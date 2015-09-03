@@ -3,6 +3,6 @@ _Simple Token Authentication_ allow users to perform an authenticated request by
 How does it work?
 -----------------
 
-_Simple Token Authentication_ provides methods to specify which **models** should act as [[token authenticatable]] and which **controllers** should act as [[token authentication handlers]] for them.
+_Simple Token Authentication_ provides methods to specify which **models** should act as [[token authenticatable]] and which **controllers** should act as [[token authentication handlers|token authentication handler]] for them.
 
 Please see [[Supported ORM/ODM/OxM]] and [[Supported Frameworks]] for details.
