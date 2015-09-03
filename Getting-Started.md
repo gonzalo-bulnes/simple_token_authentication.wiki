@@ -1,0 +1,1 @@
+_Simple Token Authentication_ allow users to perform an authenticated request by providing: an **identifier** and an **authentication token**. Those credentials can be provided either via query parameters, or request headers.
