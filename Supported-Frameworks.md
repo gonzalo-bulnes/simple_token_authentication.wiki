@@ -28,6 +28,23 @@ SomeController < ActionController::API
 end
 ```
 
+Rails Metal
+-----------
+
+_Available since_: [[v1.12.0|https://github.com/gonzalo-bulnes/simple_token_authentication/releases/tag/v1.12.0]]
+
+Any controller which inherits from `ActionController::Metal` can act as a [[token authentication handler]]:
+
+```ruby
+SomeController < ActionController::Metal
+  acts_as_token_authentication_handler_for User
+end
+```
+
+See it in action in this [example application][metal-example]!
+
+  [metal-example]: https://github.com/singfoom/metal_simple_token_authentication_example
+
 Grape
 -----
 
