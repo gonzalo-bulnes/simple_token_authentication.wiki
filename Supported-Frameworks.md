@@ -1,6 +1,6 @@
 
 
-Support exists for [[Rails|https://github.com/rails/rails]] applications and [[Rails API|https://github.com/rails-api/rails-api]] applications. Experimental support exists for [[Grape|https://github.com/ruby-grape/grape]] applications.
+Support exists for [[Rails|https://github.com/rails/rails]] applications, [[Rails API|https://github.com/rails-api/rails-api]] and [[Rails Metal|http://weblog.rubyonrails.org/2008/12/17/introducing-rails-metal]] applications. Experimental support exists for [[Grape|https://github.com/ruby-grape/grape]] applications.
 
 Rails
 -----
