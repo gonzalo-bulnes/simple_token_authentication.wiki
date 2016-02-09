@@ -20,3 +20,47 @@ class SomeControllerTest < ActionController::TestCase
   end
 end
 ```
+
+***
+
+Rspec
+--------
+
+Here is an example of how you can test-drive your configuration using [[Rspec|https://www.relishapp.com/rspec]]:
+```ruby
+require 'rails_helper'
+
+RSpec.describe 'when user logs in', type: :request do
+
+  describe "POST #create as :json" do
+
+    let(:endpoint) { user_session_path }
+    let(:headers) { {'Content-Type': 'application/json', 'Accept': 'application/json' } }
+    let(:user) { create(:user) }
+    let(:email) { user.email }
+    let(:password) { user.password }
+    let(:right_request) { { user: { email: email, password: password } } }
+    let(:wrong_request) { { user: { email: email, password: 'wrong_password' } } }
+
+    it "should successfully return access token" do
+      post endpoint, JSON.dump(right_request), headers
+
+      expect(response).to be_success
+
+      json = JSON.parse(response.body)
+      expect(json['authentication_token']).to_not be_empty
+    end
+
+    it "should return error message" do
+      post endpoint, JSON.dump(wrong_request), headers
+
+      expect(response).to have_http_status(401)
+
+      json = JSON.parse(response.body)
+      expect(json['error']).to eq I18n.t('devise.failure.invalid')
+    end
+
+  end
+
+end
+```
