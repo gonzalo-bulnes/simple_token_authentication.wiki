@@ -1,6 +1,3 @@
-Updates
-=======
-
 _Simple Token Authentication_ enforces [[semantic versionning|http://semver.org/]].
 
 To take the most benefit from **semantic versionning**:
