@@ -1,5 +1,3 @@
-# Conditional authentication
-
 The ability to conditionally authenticate based on given criteria is very important, allows you to have specific users to be able to use your website as an API (for example, paid users only). To _enable_ this behavior, the trick is very simple. Let's assume your perform this in `ApplicationController` and let's assume you have a boolean `token_authenticable` column on your user model:
 
 ```ruby
