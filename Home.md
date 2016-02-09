@@ -10,3 +10,4 @@ Table of Contents
   1. [[Updates (Semantic Versionning)]]
 1. How-to
   1. [[Conditional Authentication]]
+  1. [[Testing]]
