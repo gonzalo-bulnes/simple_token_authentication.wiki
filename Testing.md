@@ -21,8 +21,6 @@ class SomeControllerTest < ActionController::TestCase
 end
 ```
 
-***
-
 Rspec
 --------
 
@@ -64,3 +62,10 @@ RSpec.describe 'when user logs in', type: :request do
 
 end
 ```
+
+Cucumber
+--------
+
+See [#46][cukes].
+
+  [cukes]: https://github.com/gonzalo-bulnes/simple_token_authentication/issues/46
