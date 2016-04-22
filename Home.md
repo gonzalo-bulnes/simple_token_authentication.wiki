@@ -7,7 +7,7 @@ Table of Contents
 1. Support
   1. [[Supported Frameworks]]
   1. [[Supported ORM/ODM/OxM]]
-  1. [[Updates (Semantic Versionning)]]
+  1. [[Updates (Semantic Versioning)]]
 1. How-to
   1. [[Conditional Authentication]]
   1. [[Testing]]
