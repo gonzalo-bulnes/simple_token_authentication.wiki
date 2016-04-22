@@ -1,6 +1,6 @@
-_Simple Token Authentication_ enforces [[semantic versionning|http://semver.org/]].
+_Simple Token Authentication_ enforces [[semantic versioning|http://semver.org/]].
 
-To take the most benefit from **semantic versionning**:
+To take the most benefit from **semantic versioning**:
 
 - Define a **pessimistic version constraint** in your `Gemfile` or `.gemspec`
 
