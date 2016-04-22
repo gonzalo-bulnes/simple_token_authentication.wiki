@@ -12,7 +12,7 @@ Table of Contents
   1. [[Conditional Authentication]]
   1. [[Testing]]
 1. Troubleshooting
-  1. ...
+  1. Unexpected HTTP 401 Errors
 1. Development
   1. Testing
     1. [[Regression Testing]]
