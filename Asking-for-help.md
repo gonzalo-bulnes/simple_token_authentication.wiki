@@ -87,9 +87,9 @@ The issues which are part of the [FAQ][faq] have (often) quite good titles and c
 
 ----
 If the title you intend to use is very similar to the title of an existing issue, it is often better to **post your question in that issue first**.
+It is always easy to move to a new issue if necessary, and other people confronted to a similar issue may benefit from the details you give in your question.
 
 ----
-It is always easy to move to a new issue if necessary, and other people confronted to a similar issue may benefit from the details you give in your question.
 
 #### Create your own title
 
