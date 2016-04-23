@@ -13,6 +13,7 @@ Table of Contents
   1. [[Testing]]
 1. Troubleshooting
   1. [[Unexpected HTTP 401 Errors]]
+  1. [[Asking for help]]
 1. Development
   1. Testing
     1. [[Regression Testing]]
