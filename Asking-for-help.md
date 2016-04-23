@@ -77,7 +77,7 @@ Once you got that information, it's time to choose a title/place to ask you ques
 
 ### Choosing a good title
 
-Choosing a short, yet descriptive title can be difficult. Don't worry too much about it, we all define things differently. Don't try to make it too precise, however, often an approximative title is better than a precise -but misleading- one!
+Choosing a short, yet descriptive title can be difficult. Don't worry too much about it, we all define things differently. Don't try to make it too precise either, often an approximative title is better than a precise -but misleading- one!
 
 #### Try to find a good title in existing issues
 
