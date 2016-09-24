@@ -1,5 +1,15 @@
 Welcome to the Simple Token Authentication Wiki!
 
+
+***
+
+Work is in progress to re-organize the gem documentation!
+Please take a minute to contribute with your feedback in [#271](https://github.com/gonzalo-bulnes/simple_token_authentication/issues/271) : )
+
+***
+
+
+
 Table of Contents
 -----------------
 
