@@ -39,7 +39,10 @@ class Users::SessionsController < Devise::SessionsController
 end
 ```
 
+Thanks [@jeremylynch][orig]!
+
   [src]: https://github.com/plataformatec/devise/blob/4-1-stable/app/controllers/devise/sessions_controller.rb#L15-L22
+  [orig]: https://github.com/gonzalo-bulnes/simple_token_authentication/issues/293
 
 ## Client-side
 
