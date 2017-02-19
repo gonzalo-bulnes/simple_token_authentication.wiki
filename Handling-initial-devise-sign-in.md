@@ -17,9 +17,9 @@ class Users::SessionsController < Devise::SessionsController
          self.resource = warden.authenticate!(auth_options)
          sign_in(resource_name, resource)
          render json: {
-          success: true,
-          auth_token: resource.authentication_token,
-          email: resource.email
+           success: true,
+           auth_token: resource.authentication_token,
+           email: resource.email
          }
       }
     end
