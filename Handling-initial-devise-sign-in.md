@@ -1,7 +1,7 @@
 ## The problem
-simple_token_authentication only provides the functionality to authenticate a user based on the `authentication_token`. 
+[simple_token_authentication](https://github.com/gonzalo-bulnes/simple_token_authentication) only provides the functionality to authenticate a user based on their `authentication_token`. 
 
-The issue that remains is to handle the **first contact** from the API and returning the `authentication_token`. 
+The issue that remains is to handle the **first contact** from the API and return the `authentication_token`. 
 
 ## The solution
 
@@ -20,9 +20,9 @@ class Users::SessionsController < Devise::SessionsController
   protected
 
   def return_authentication_token
-  	self.resource = warden.authenticate!(auth_options)
-  	sign_in(resource_name, resource)
-  	render json: {
+    self.resource = warden.authenticate!(auth_options)
+    sign_in(resource_name, resource)
+    render json: {
       success: true,
       auth_token: resource.authentication_token,
       email: resource.email
