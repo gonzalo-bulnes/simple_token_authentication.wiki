@@ -14,13 +14,13 @@ class Users::SessionsController < Devise::SessionsController
     respond_to do |format|
        format.any(*navigational_formats) { super }
        format.json {
-        self.resource = warden.authenticate!(auth_options)
-	sign_in(resource_name, resource)
-	render json: {
-	  success: true,
-	  auth_token: resource.authentication_token,
-	  email: resource.email
-	}
+         self.resource = warden.authenticate!(auth_options)
+         sign_in(resource_name, resource)
+         render json: {
+          success: true,
+          auth_token: resource.authentication_token,
+          email: resource.email
+         }
       }
     end
   end
