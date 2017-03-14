@@ -19,7 +19,7 @@ Unexpected HTTP 401 errors may happen (`{"error":"You need to sign in or sign up
 
 class SomeController < ApplicationController
 
-  before_action: :authenticate_admin! # will prevent token authentication if it fails
+  before_action :authenticate_admin! # will prevent token authentication if it fails
   acts_as_token_authentication_handler_for Admin
 
   # ...
@@ -37,8 +37,8 @@ class SomeController < ApplicationController
 
   # Because it defaults to `fallback: :devise`,
   # the token auth. declaration is equivalent to:
-  #acts_as_token_authentication_handler_for Admin
-  #before_action: :authenticate_admin!
+  # acts_as_token_authentication_handler_for Admin
+  # before_action :authenticate_admin!
 
   # ...
 end
@@ -53,7 +53,7 @@ end
 
 class SomeController < ParentController
 
-  before_action: :authenticate_admin! # will prevent token authentication if it fails
+  before_action :authenticate_admin! # will prevent token authentication if it fails
 
   # I assume that we don't want to remove this callback because
   # it is used by other controllers as well.
@@ -82,13 +82,13 @@ class SomeController < ApplicationController
 
   # Order matters when defining or skipping callbacks,
   # the Devise callback must be skipped BEFORE declaring token auth. handling
-  skip_before_action: :authenticate_admin!
+  skip_before_action :authenticate_admin!
   acts_as_token_authentication_handler_for Admin
 
   # Because it defaults to `fallback: :devise`,
   # the token auth. declaration is equivalent to:
-  #acts_as_token_authentication_handler_for Admin
-  #before_action: :authenticate_admin!
+  # acts_as_token_authentication_handler_for Admin
+  # before_action :authenticate_admin!
 
   # ...
 end
