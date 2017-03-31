@@ -39,6 +39,12 @@ class Users::SessionsController < Devise::SessionsController
 end
 ```
 
+Thanks [@jeremylynch][orig]!
+
+  [src]: https://github.com/plataformatec/devise/blob/4-1-stable/app/controllers/devise/sessions_controller.rb#L15-L22
+  [orig]: https://github.com/gonzalo-bulnes/simple_token_authentication/issues/293
+
+
 ## Changing the routes to match the new updated Sessions Controller 
 ```ruby
 # routes.rb file:
@@ -46,11 +52,6 @@ end
  devise_for :users,  controllers: {sessions: 'users/sessions'}
 
 ```
-
-Thanks [@jeremylynch][orig]!
-
-  [src]: https://github.com/plataformatec/devise/blob/4-1-stable/app/controllers/devise/sessions_controller.rb#L15-L22
-  [orig]: https://github.com/gonzalo-bulnes/simple_token_authentication/issues/293
 
 ## Client-side
 
