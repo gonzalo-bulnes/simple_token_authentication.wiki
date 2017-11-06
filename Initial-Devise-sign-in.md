@@ -49,7 +49,7 @@ Thanks [@jeremylynch][orig]!
 ```ruby
 # routes.rb file:
 
- devise_for :users,  controllers: {sessions: 'users/sessions'}
+ devise_for :users, only: [:sessions], controllers: {sessions: 'users/sessions'}
 
 ```
 
