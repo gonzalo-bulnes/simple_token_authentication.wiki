@@ -60,8 +60,13 @@ ActionController::InvalidAuthenticityToken in Users::SessionsController#create
 
 to fix that just add this to your application_controller.rb
 ```
-  protect_from_forgery
-  skip_before_action :verify_authenticity_token, if: :json_request?
+  protect_from_forgery with: :null_session, if: :json_request?
+
+  protected
+
+  def json_request?
+    request.format.json?
+  end
 
   protected
 
