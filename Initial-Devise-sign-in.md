@@ -52,7 +52,37 @@ Thanks [@jeremylynch][orig]!
  devise_for :users, only: [:sessions], controllers: {sessions: 'users/sessions'}
 
 ```
+## If you using full rails
+you will get some error like 
+```
+ActionController::InvalidAuthenticityToken in Users::SessionsController#create
+```
 
+to fix that just add this to your application_controller.rb
+```
+  protect_from_forgery
+  skip_before_action :verify_authenticity_token, if: :json_request?
+
+  protected
+
+  def json_request?
+    request.format.json?
+  end
+```
+
+## example request with CURL
+```
+curl --request POST \
+  --url http://localhost:3000/users/sign_in \
+  --header 'Accept: application/json' \
+  --header 'Content-Type: application/json' \
+  --data '{
+	"user": {
+		"email":"user@user.com",
+		"password":"password"
+	}
+}'
+```
 ## Client-side
 
 _Have you implemented *token authentication* in a mobile app or a front-end component? Contributed examples would be welcome!_
