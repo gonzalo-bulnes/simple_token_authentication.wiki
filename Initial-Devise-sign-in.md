@@ -45,7 +45,7 @@ Thanks [@jeremylynch][orig]!
   [orig]: https://github.com/gonzalo-bulnes/simple_token_authentication/issues/293
 
 
-## Changing the routes to match the new updated Sessions Controller 
+### Changing the routes to match the new updated Sessions Controller 
 ```ruby
 # routes.rb file:
 
