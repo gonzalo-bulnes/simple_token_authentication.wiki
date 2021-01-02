@@ -74,7 +74,7 @@ You can solve the error `ActionController::InvalidAuthenticityToken in Users::Se
 
 ```
 
-### Testing request with cURL
+#### Testing request with cURL
 
 ```
 curl --request POST \
